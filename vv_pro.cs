@@ -34,7 +34,9 @@ namespace cAlgo.Robots
         private DateTime _lastT = DateTime.MinValue, _coolEnd = DateTime.MinValue;
         private int _day = -1, _opened = 0, _wins = 0, _losses = 0, _seqLoss = 0;
         private double _grossProfit = 0, _grossLoss = 0, _peakNet = 0;
-        private readonly HashSet<string> _sec = new HashSet<string>(), _rev = new HashSet<string>(), _closing = new HashSet<string>();
+        private readonly HashSet<string> _sec = new HashSet<string>();
+        private readonly HashSet<string> _rev = new HashSet<string>();
+        private readonly HashSet<string> _closing = new HashSet<string>();
 
         protected override void OnStart()
         {
