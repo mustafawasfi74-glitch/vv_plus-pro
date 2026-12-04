@@ -7,10 +7,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '6.0.x'
+          dotnet-version: '8.0.x'
       - name: Build Algo
         run: |
-          dotnet new classlib -n vv_pro -f net6.0
+          dotnet new classlib -n vv_pro -f net8.0
           cp vv_pro.cs vv_pro/Class1.cs
           dotnet add vv_pro package cTrader.Automate
           dotnet build vv_pro -c Release
@@ -18,4 +18,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: vv_pro-Algo
-          path: vv_pro/bin/Release/net6.0/*.algo
+          path: vv_pro/bin/Release/net8.0/*.algo
